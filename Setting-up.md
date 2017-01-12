@@ -1,6 +1,6 @@
 # Introduction
 
-The TA_app is a Rails app following the Model-Viewer-Controller (MVC) framework. In a typical MVC application you will find these three fundamental parts:
+The TA_app is a Rails app following the Model-Viewer-Controller (MVC) framework, hosted on Heroku. In a typical MVC application you will find these three fundamental parts:
 
 1. Data (Model)
 2. An interface to view and modify the data (View)
@@ -39,9 +39,9 @@ With a site already set up, we only need to wipe the old students' data and make
 1. Wipe old database. In the terminal, from the root directory
 - Reset the database: `heroku pg:reset DATABASE_URL`. Confirm.
 - Re-create the database schema: `heroku run rake db:migrate`.
-2. Rename the site: `heroku apps:rename new-site-name`.
+2. Rename the app and URL on Heroku: `heroku apps:rename new-site-name`.
 
-If you change the site name, you also want to to:
+If you change the app name, you also want to to:
 
 1. Edit the how the site name appears in `app > helpers > application_helper.rb > full_title / site_title`. After editing these helper functions, the site name will change across the app.
 2. Edit mailer host in `config > environments > production.rb > config.action_mailer.default_url_options = { host: "mysiteurl.com" }`. This is because emails sent to user contains links to our site (e.g. Click here to view your score). For such links to work after we change the site name, we need them to use our new site name instead of the old one.
