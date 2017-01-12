@@ -1,14 +1,52 @@
-# Add authenticated users
+# Introduction
 
-- Sign in to heroku, add contributors email
+The TA_app is a Rails app following the Model-Viewer-Controller (MVC) framework. In a typical MVC application you will find these three fundamental parts:
 
-# Wipe old database
+1. Data (Model)
+2. An interface to view and modify the data (View)
+3. Operations that can be performed on the data (Controller)
 
-In the terminal, from the root directory
+The MVC pattern, in a nutshell, is this:
 
+1. The model represents the data, and does nothing else. The model does NOT depend on the controller or the view.
+2. The view displays the model data, and sends user actions (e.g. button clicks) to the controller.
+3. The controller provides model data to the view, and interprets user actions such as button clicks. The controller depends on the view and the model. In some cases, the controller and the view are the same object.
+
+(Source:  [What is MVC? by Tom Dalling](http://www.tomdalling.com/blog/software-design/model-view-controller-explained/))
+
+All of these codes are contained in `TA_app > app > controllers / view / models etc.` I anticipate that a new teaching assistant only ever needs to be familiar with:
+
+- `app > helpers > application_helper.rb` to edit side-wide helper functions, namely site_name
+- `app > views > user_mailer` to edit the emails sent to users 
+- `app > views > static_pages` to edit the static information on the site, such as About, Contact, etc.
+
+# Prerequisites
+
+- Set up [Heroku Command Line Interface](https://devcenter.heroku.com/articles/heroku-cli)
+- Set up git (so that you can push changes to Heroku)
+
+To edit the site
+
+1. Clone the code repository `heroku git:clone -a myapp`
+2. After making any change to the code `git push heroku master` to push the change to go live
+
+# Setting up
+
+## Starting from an existing site hosted on Heroku
+
+With a site already set up, we only need to wipe the old students' data and make minor changes such as site name, contact information, etc.
+
+1. Wipe old database. In the terminal, from the root directory
 - Reset the database: `heroku pg:reset DATABASE_URL`. Confirm.
 - Re-create the database schema: `heroku run rake db:migrate`.
-- Rename the site: `heroku apps:rename new-site-name`
+2. Rename the site: `heroku apps:rename new-site-name`.
+
+If you change the site name, you also want to to:
+
+1. Edit the how the site name appears in `app > helpers > application_helper.rb > full_title / site_title`. After editing these helper functions, the site name will change across the app.
+2. Edit mailer host in `config > environments > production.rb > config.action_mailer.default_url_options = { host: "mysiteurl.com" }`. This is because emails sent to user contains links to our site (e.g. Click here to view your score). For such links to work after we change the site name, we need them to use our new site name instead of the old one.
+
+Finally, edit any static information if necessary in `app > views > static_pages`
 
 # Heroku basics
 
