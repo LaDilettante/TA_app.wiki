@@ -14,7 +14,7 @@ The MVC pattern, in a nutshell, is this:
 
 (Source:  [What is MVC? by Tom Dalling](http://www.tomdalling.com/blog/software-design/model-view-controller-explained/))
 
-All of these codes are contained in `TA_app > app > controllers / view / models etc.` I anticipate that a new teaching assistant only ever needs to be familiar with:
+All of these codes are contained in `TA_app > app > controllers / views / models etc.` I anticipate that a new teaching assistant only ever needs to be familiar with:
 
 - `app > helpers > application_helper.rb` to edit side-wide helper functions, namely site_name
 - `app > views > user_mailer` to edit the emails sent to users 
