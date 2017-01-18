@@ -24,6 +24,7 @@ All of these codes are contained in `TA_app > app > controllers / views / models
 
 - Set up [Heroku Command Line Interface](https://devcenter.heroku.com/articles/heroku-cli)
 - Set up git (so that you can push changes to Heroku)
+- Install Ruby on Rails (Good idea to go through the "Getting started" document on the Heroku website once you've installed RoR)
 
 To edit the site
 
