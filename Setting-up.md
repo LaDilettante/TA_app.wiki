@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 The TA_app is a Rails app following the Model-Viewer-Controller (MVC) framework, hosted on Heroku. In a typical MVC application you will find these three fundamental parts:
 
@@ -20,22 +20,22 @@ All of these codes are contained in `TA_app > app > controllers / views / models
 - `app > views > user_mailer` to edit the emails sent to users 
 - `app > views > static_pages` to edit the static information on the site, such as About, Contact, etc.
 
-# Prerequisites
+## Prerequisites
 
 - Set up [Heroku Command Line Interface](https://devcenter.heroku.com/articles/heroku-cli)
 - Set up git (so that you can push changes to Heroku)
 - Install Ruby on Rails (Good idea to go through the "Getting started" document on the Heroku website once you've installed RoR)
 
-To edit the site
+## Editing the Site
 
 1. Clone the code repository `heroku git:clone -a myapp` (for instance, the app name for Spring 2017 MLE is ps733-s17, so type that app name instead of 'myapp')
 2. After making any change to the code:
  - `git commit -a -m "Insert description of changes here"`
  - `git push heroku master` to push the change to go live
 
-# Setting up
+## Setting up
 
-## Starting from an existing site hosted on Heroku
+### Starting from an existing site hosted on Heroku
 
 With a site already set up, we only need to wipe the old students' data and make minor changes such as site name, contact information, etc.
 
@@ -51,6 +51,6 @@ If you change the app name, you also want to to:
 
 Finally, edit any static information if necessary in `app > views > static_pages`
 
-# Heroku basics
+## Heroku basics
 
 - Open a terminal `heroku run console`. `Ctrl + D` to detach.
