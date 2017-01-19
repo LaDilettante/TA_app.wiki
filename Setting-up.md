@@ -36,9 +36,7 @@ All of these codes are contained in `TA_app > app > controllers / views / models
 
 **Why push the change to both Heroku and Github?** If you run `git remote --verbose`, you will see that the code repository has two remote repositories, `heroku` and `origin`. 
 - `heroku` is where the live site lives. You push changes to this repository if you want the live site to change.
-- `origin` is the Github repository of the code, essentially a bunch of text files. You push changes to this repository if you want the code changes to be stored on Github. By default, `origin` points to this Github repository -- thus, you need to be added as a collaborator on this Github repo in order to push changes.
-
-
+- `origin` is the Github repository of the code. You push changes to this repository if you want the code changes to be stored on Github. By default, `origin` points to [this Github repository](https://github.com/LaDilettante/TA_app.git). Thus you need to be added as a collaborator on this Github repo in order to push changes.
 
 ## Setting up
 
