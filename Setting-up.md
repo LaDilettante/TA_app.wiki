@@ -31,7 +31,14 @@ All of these codes are contained in `TA_app > app > controllers / views / models
 1. Clone the code repository `heroku git:clone -a myapp` (for instance, the app name for Spring 2017 MLE is ps733-s17, so type that app name instead of 'myapp')
 2. After making any change to the code:
  - `git commit -a -m "Insert description of changes here"`
- - `git push heroku master` to push the change to go live
+ - `git push heroku master` to push the change to go live on Heroku
+ - (Optional, but recommended) `git push origin master` to push the change to Github repository so that you can see the code changes plus have a backup
+
+**Why push the change to both Heroku and Github?** If you run `git remote --verbose`, you will see that the code repository has two remote repositories, `heroku` and `origin`. 
+- `heroku` is where the live site lives. You push changes to this repository if you want the live site to change.
+- `origin` is the Github repository of the code, essentially a bunch of text files. You push changes to this repository if you want the code changes to be stored on Github. By default, `origin` points to this Github repository -- thus, you need to be added as a collaborator on this Github repo in order to push changes.
+
+
 
 ## Setting up
 
