@@ -29,7 +29,9 @@ All of these codes are contained in `TA_app > app > controllers / views / models
 To edit the site
 
 1. Clone the code repository `heroku git:clone -a myapp` (for instance, the app name for Spring 2017 MLE is ps733-s17, so type that app name instead of 'myapp')
-2. After making any change to the code `git push heroku master` to push the change to go live
+2. After making any change to the code:
+ - `git commit -a -m "Insert description of changes here"`
+ - `git push heroku master` to push the change to go live
 
 # Setting up
 
