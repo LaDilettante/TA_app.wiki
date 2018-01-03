@@ -38,7 +38,7 @@ All of these codes are contained in `TA_app > app > controllers / views / models
 - `heroku` is where the live site lives. You push changes to this repository if you want the live site to change.
 - `origin` is the Github repository of the code. You push changes to this repository if you want the code changes to be stored on Github. By default, `origin` points to [this Github repository](https://github.com/LaDilettante/TA_app.git). Thus you need to be added as a collaborator on this Github repo in order to push changes.
 
-3. Some of the configs (in the form of secret environment variables) are stored on Heroku's setting page. These include: SendGrid username and password, S3 storage bucket name, access key ID, secret access key. Be aware of these, but there is no need to edit them.
+3. Some of the configs (in the form of secret environment variables) are stored on Heroku's setting page. These include: SendGrid username and password, S3 storage bucket name, access key ID, secret access key (under the anh.le91@gmail.com Amazon account). There is no need to edit these -- ask Anh Le if there's a problem.
 
 ## Setting up
 
